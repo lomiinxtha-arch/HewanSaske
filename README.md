@@ -1,4 +1,4 @@
-# ◄⸻̅͟ˣ͠𓆩𝐑꯭꘍꯭֟፝͡᪂꘍꯭ 𝐋꯭𖾝ԍ𖾝꯭֟፝͡᎔꯭𑀘𓆪꯭ˣ͢ — WhatsApp Control Center
+# ◄⸻̅͟ˣ͠Thirld World— WhatsApp Control Center
 
 ## Features
 - 📱 Bulk message sender (Groups + Phone Numbers)
